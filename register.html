@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="form-box">
+        <h2>Register</h2>
+
+        <form action="#" method="post">
+
+            <div class="input-group">
+                <label>First Name</label>
+                <input type="text" name="firstname" required>
+            </div>
+
+            <div class="input-group">
+                <label>Middle Name</label>
+                <input type="text" name="middlename">
+            </div>
+
+            <div class="input-group">
+                <label>Last Name</label>
+                <input type="text" name="lastname" required>
+            </div>
+
+            <!-- Course Dropdown -->
+            <div class="input-group">
+                <label>Course</label>
+                <select name="course" id="course" required>
+                    <option value="" disabled selected>Select your course</option>
+                    <option value="BSIS">BSIS</option>
+                    <option value="BSA">BSA</option>
+                    <option value="BPA">BPA</option>
+                    <option value="BSM">BSM</option>
+                    <option value="BSE">BSE</option>
+                </select>
+            </div>
+
+            <!-- Gender Dropdown -->
+            <div class="input-group">
+                <label>Gender Identity</label>
+                <select name="gender" id="gender" required>
+                    <option value="" disabled selected>Select your gender</option>
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn">SUBMIT</button>
+
+            <p class="link-text">
+                Already have an account? <a href="login.html">Login</a>
+            </p>
+
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
